@@ -3,10 +3,6 @@
 the link to the challenge:
 https://007kkowalski.github.io/my-ctf-challenge/
 
-# my-ctf-challenge
-
-Play the live challenge: https://007kkowalski.github.io/my-ctf-challenge/
-
 A browser-based 3-flag Capture the Flag (CTF) recon arena with client-side SHA-256 verification and optional Python helper scripts.
 
 ## Challenges
