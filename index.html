@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My-CTF // Terminal Arena</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="terminal">
+    <header>
+      <h1>MY-CTF // RECON ARENA</h1>
+      <p>Find all 3 flags using browser inspection, decoding, and DevTools.</p>
+    </header>
+
+    <!-- Clue 1 (Recon): CTF{html_comments_are_public} -->
+    <section class="challenge" data-flag="flag_1_comments">
+      <h2>01. Source Comment</h2>
+      <p>Inspect the page source to locate the hidden developer note.</p>
+      <div class="controls">
+        <input type="text" placeholder="CTF{...}" autocomplete="off" />
+        <button type="button">Verify</button>
+      </div>
+      <p class="status"></p>
+    </section>
+
+    <section class="challenge" data-flag="flag_2_base64">
+      <h2>02. Encoded Payload</h2>
+      <p>Decode this Base64 string: <code>Q1RGe2Jhc2U2NF9pc19lbmNvZGluZ19ub3RfZW5jcnlwdGlvbn0=</code></p>
+      <div class="controls">
+        <input type="text" placeholder="CTF{...}" autocomplete="off" />
+        <button type="button">Verify</button>
+      </div>
+      <p class="status"></p>
+    </section>
+
+    <section class="challenge" data-flag="flag_3_console">
+      <h2>03. Console Leak</h2>
+      <p>Open DevTools Console (<code>F12</code> / <code>Ctrl+Shift+I</code>) for a hint.</p>
+      <div class="controls">
+        <input type="text" placeholder="CTF{...}" autocomplete="off" />
+        <button type="button">Verify</button>
+      </div>
+      <p class="status"></p>
+    </section>
+  </main>
+</body>
+</html>
